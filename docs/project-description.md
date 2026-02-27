@@ -27,3 +27,9 @@ git-assignment/
   - Add
   - Subtract
   - Multiply
+
+## Usage
+Run the program from the project root:
+
+```bash
+python src/main.py
