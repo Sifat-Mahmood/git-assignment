@@ -1,13 +1,29 @@
-# Git Assignment Project
+# 🚀 Git Assignment Project
 
-**Name:** Sifat Mahmood  
+## 👤 Author
+**Sifat Mahmood**
 
-## What this project does
-This project is created to practice:
-- Git initialization
-- Creating commits
-- Working with branches
-- Merging branches
+---
+
+## 📌 Project Description
+This project was created to practice Git and GitHub operations including:
+
+- Initializing a Git repository
+- Making structured commits
+- Creating and merging branches
+- Working with feature branches
 - Pushing code to GitHub
 
-It also prints my name and today’s date using Python.
+---
+
+## 🛠 Features
+- Prints my name
+- Prints today's date
+- Basic calculator functions
+
+---
+
+## ▶ How to Run
+
+```bash
+python src/main.py
